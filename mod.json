@@ -22,7 +22,7 @@
       "name": "Enable",
       "type": "bool",
       "default": true,
-      "description":" Enable Mod"
+      "description":"Show / Hide the Overlay"
     },
     "intensity": {
       "name": "Intensity",
@@ -30,7 +30,7 @@
       "description":" How dark it is",
       "default": 40,
       "min": 0,
-      "max": 125,
+      "max": 170,
       "control": {
         "slider": true
       }
