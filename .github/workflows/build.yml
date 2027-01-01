@@ -1,0 +1,44 @@
+name: Build Geode mod
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build ${{ matrix.platform.name }}
+    runs-on: ${{ matrix.platform.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        platform:
+          - name: Windows
+            runner: windows-latest
+            target: Win64
+          - name: Android 64-bit
+            runner: ubuntu-latest
+            target: Android64
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Build Geode mod
+        id: build
+        uses: geode-sdk/build-geode-mod@dce36b35e1c3d9d8af92347760b12eba3caf4004
+        with:
+          sdk: given
+          target: ${{ matrix.platform.target }}
+
+      - name: Upload .geode package
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.platform.name }}-geode
+          path: ${{ steps.build.outputs.build-output }}
+          if-no-files-found: error

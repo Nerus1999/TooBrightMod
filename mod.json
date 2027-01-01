@@ -1,0 +1,36 @@
+{
+  "geode": "6.2.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "id": "thriftysky.too-bright",
+  "name": "Too bright?",
+  "version": "v1.0.0",
+  "developer": "ThriftySky25",
+  "description": "A mod that puts a dark overlay on your game screen",
+  "resources": {
+    "files": [
+      "resources/*"
+    ]
+  },
+  "settings": {
+    "mod-enabled": {
+      "name": "Enable",
+      "type": "bool",
+      "default": true,
+      "description":" Enable Mod"
+    },
+    "intensity": {
+      "name": "Intensity",
+      "type": "int",
+      "description":" How dark it is",
+      "default": 40,
+      "min": 0,
+      "max": 125,
+      "control": {
+        "slider": true
+      }
+    }
+  }
+}

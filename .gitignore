@@ -1,0 +1,6 @@
+build/
+build-*/
+.cache/
+*.so
+*.dll
+*.geode
