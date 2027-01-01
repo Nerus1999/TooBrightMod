@@ -1,4 +1,4 @@
-name: Build Geode Mod
+name: Build Mod to All Platforms
 
 on:
   workflow_dispatch:
