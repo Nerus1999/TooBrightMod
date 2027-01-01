@@ -1,3 +1,4 @@
 # v1.0.0
 - First Release
-- Windows & Android
+- Released on All Platforms
+- Changed Max 120 -> 170
