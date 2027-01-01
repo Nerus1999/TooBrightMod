@@ -7,4 +7,4 @@ I made this mod out of boredom and also for a cpp experience ( i only know pytho
 No AI was used while making this mod.
 
 # Credits
-Geode SDK Docs - Definitely helped me on how stuff work
+[Geode SDK Docs](https://docs.geode-sdk.org/) - Definitely helped me on how stuff worked
