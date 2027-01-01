@@ -1,16 +1,15 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/MenuLayer.hpp>
 #include <Geode/ui/OverlayManager.hpp>
-
 using namespace geode::prelude;
 
-// Not Yet Optimized, im new to this language.
+// Bad code.
 $on_mod(Loaded){
     listenForSettingChanges<int64_t>("intensity", [](int64_t value) {
         auto enabled = Mod::get()->getSettingValue<bool>("mod-enabled");
         auto overlay = OverlayManager::get()->getChildByID("overlay"_spr);
         if (overlay) {
-            auto dim = static_cast<GLubyte>(std::clamp<int64_t>(value, 0, 125));
+            auto dim = static_cast<GLubyte>(std::clamp<int64_t>(value, 0, 170));
             static_cast<CCLayerColor*>(overlay)->setOpacity(dim);
         }
     });
@@ -22,12 +21,12 @@ $on_mod(Loaded){
     });
 }
 
-// Should i call this shi on mod loaded?
+// Should i call this stuff on mod loaded?
 class $modify(MenuLayer) {
     bool init() {
         if (!MenuLayer::init()) return false;
         auto intensity = Mod::get()->getSettingValue<int64_t>("intensity");
-        auto dim = static_cast<GLubyte>(std::clamp<int64_t>(intensity, 0, 125));
+        auto dim = static_cast<GLubyte>(std::clamp<int64_t>(intensity, 0, 170));
         
         auto overlayManager = OverlayManager::get();
         if (!overlayManager->getChildByID("overlay"_spr)){
