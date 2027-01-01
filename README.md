@@ -1,6 +1,6 @@
 # Too Bright
 Game too bright for ya? This mod might help you!
-This mod will simply add a Overlay to the screen, and it can be changed depending on how u want.
+This mod will simply add an Overlay to the screen, and it can be changed depending on how u want.
 
 # About
 I made this mod out of boredom and also for cpp experience
