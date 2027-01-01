@@ -9,6 +9,9 @@
   "version": "v1.0.0",
   "developer": "ThriftySky25",
   "description": "A mod that puts a dark overlay on your game screen",
+  "links": {
+    "source": "https://github.com/Nerus1999/TooBrightMod/"
+  },
   "resources": {
     "files": [
       "resources/*"
