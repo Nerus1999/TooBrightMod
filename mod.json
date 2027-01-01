@@ -35,5 +35,9 @@
         "slider": true
       }
     }
-  }
+  },
+  "tags": [
+    "universal",
+    "offline"
+  ]
 }
